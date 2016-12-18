@@ -56,8 +56,6 @@ Ghostscript does the trick, add your source file name at end.
 
 gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/prepress -dNOPAUSE -dQUIET -dBATCH -sOutputFile=output.pdf yourfile.pdf
 
-
-
 ## Project log
 
 Problems with Firefox 50.0 Zotero beta 5 plugin - resolved
