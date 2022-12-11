@@ -1,0 +1,3 @@
+# Glossary
+
+* Static Website - A static website is a site that doesn't rely on a content management system (CMS), instead it is made of HTML, Images, and other resources. In the context of Mute 'Static Website' means the conversion from a CMS (Drupal) to an archived static website. [Here](https://www.drupal.org/project/static) is an example Drupal module for static site generation. Wikipedia [Static web page](https://en.wikipedia.org/wiki/Static_web_page).
